@@ -1,4 +1,3 @@
-Welcome to the 2026_S2C_Trees wiki!
 # 澳門古樹保育研究平台｜導覽
 
 > 這個 Wiki 只做**入口導覽**。正式文件都在 repo 內，會跟程式碼一起版本控制，請以 repo 為準。
