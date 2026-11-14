@@ -9,15 +9,24 @@
 - 前端：原生 JavaScript（無框架、無 CDN，可離線）
 - 後端：Vercel Serverless Functions
 - 資料庫：Neon PostgreSQL（`db/001_schema.sql`）
-- 照片：Vercel Blob
+- 照片：Vercel Blob ／ 站內官方照片 657 張（高解析版）
 
 ## 線上入口
 
 | 入口 | 網址 |
 |---|---|
-| 主站 | https://old-trees-mylearning.vercel.app |
-| 世界地圖專題（合作作品） | https://old-trees-mylearning.vercel.app/partner/ |
+| 主站（正式版） | https://old-trees-mylearning.vercel.app |
+| 世界地圖（全球 → 珠三角 → 澳門 → 單棵） | https://old-trees-mylearning.vercel.app/#/map |
 | 版本紀錄 | https://github.com/RimuruTempest0417/2026_S2C_Trees/releases |
+
+### 開發版（隨每次推送自動更新）
+
+| 入口 | 網址 |
+|---|---|
+| 開發版首頁 | https://2026s2ctrees-git-develop-mylearning.vercel.app |
+| 開發版世界地圖 | https://2026s2ctrees-git-develop-mylearning.vercel.app/#/map |
+
+開發版是 `develop` 分支的最新狀態，可能有未完成的功能；正式對外請用上面的主站。
 
 ## 文件索引（都在 repo 裡）
 
@@ -40,7 +49,7 @@
 ## 目前版本
 
 - 正式站：**v1.1.1**
-- 開發中：v1.2.0（併入世界地圖專題）
+- 開發中：**v1.2.0** — 整合第二名同學的作品：世界地圖模式、657 張高解析照片、專題導覽
 
 ## 注意
 
