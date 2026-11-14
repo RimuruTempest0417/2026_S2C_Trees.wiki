@@ -25,6 +25,7 @@
 |---|---|
 | 開發版首頁 | https://2026s2ctrees-git-develop-mylearning.vercel.app |
 | 開發版世界地圖 | https://2026s2ctrees-git-develop-mylearning.vercel.app/#/map |
+| 開發版專題導覽 | https://2026s2ctrees-git-develop-mylearning.vercel.app/#/story |
 
 開發版是 `develop` 分支的最新狀態，可能有未完成的功能；正式對外請用上面的主站。
 
