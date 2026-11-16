@@ -15,8 +15,8 @@
 
 | 入口 | 網址 |
 |---|---|
-| 主站（正式版） | https://old-trees-mylearning.vercel.app |
-| 世界地圖（全球 → 珠三角 → 澳門 → 單棵） | https://old-trees-mylearning.vercel.app/#/map |
+| 主站（正式版） | https://2026s2ctrees.vercel.app |
+| 世界地圖（全球 → 珠三角 → 澳門 → 單棵） | https://2026s2ctrees.vercel.app/#/map |
 | 版本紀錄 | https://github.com/RimuruTempest0417/2026_S2C_Trees/releases |
 
 ### 開發版（隨每次推送自動更新）
